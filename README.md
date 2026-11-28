@@ -9,6 +9,6 @@ An advanced Machine Learning system that uses predictive analytics to identify c
 - src: Source code
 ## Current Features
 
-- Project initialization
+- Project initializations meow
 - Basic project structure
 - Machine Learning development environment
