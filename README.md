@@ -10,6 +10,6 @@ A predictive analytics solution powered by Machine Learning to identify customer
 - src: Source code
 ## Current Features
 
-- Project initialization
+- Project initialization awoo
 - Basic project structure
 - Machine Learning development environment
