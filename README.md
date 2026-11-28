@@ -1,8 +1,7 @@
 # Customer Churn Prediction
 
 ## Project Description
-An advanced Machine Learning system for predicting customer churn.
-
+An advanced Machine Learning system that uses predictive analytics to identify customers at risk of leaving.
 ## Project Structure
 - data: Dataset files
 - models: Trained ML models
