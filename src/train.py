@@ -21,6 +21,6 @@ model = LogisticRegression()
 # Train model
 model.fit(X, y)
 
-print("Model training failed!")
+print("Model trained successfully!")
 
 print("Model accuracy:", model.score(X, y))
