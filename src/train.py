@@ -24,3 +24,4 @@ model.fit(X, y)
 print("Model trained successfully!")
 
 print("Model accuracy:", model.score(X, y))
+print("Model training version 2")
