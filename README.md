@@ -8,3 +8,8 @@ A Machine Learning project to predict whether a customer will leave a company.
 - models: Trained ML models
 - notebooks: Data analysis experiments
 - src: Source code
+## Current Features
+
+- Project initialization
+- Basic project structure
+- Machine Learning development environment
