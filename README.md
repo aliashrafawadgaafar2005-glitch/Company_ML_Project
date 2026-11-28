@@ -1,7 +1,7 @@
 # Customer Churn Prediction
 
 ## Project Description
-A Machine Learning project to predict whether a customer will leave a company.
+A predictive analytics solution powered by Machine Learning to identify customers at risk of leaving.
 
 ## Project Structure
 - data: Dataset files
